@@ -1,0 +1,18 @@
+# Desafio 1: Inverter uma String
+
+def inverter_string(s):
+    """
+    Função que inverte a string recebida como parâmetro.
+    
+    Parâmetros:
+    s (str): A string que será invertida.
+    
+    Retorna:
+    str: A string invertida.
+    """
+    return s[::-1]
+
+if __name__ == "__main__":
+    # Exemplo de uso
+    texto = input("Digite uma string para inverter: ")
+    print(f"String invertida: {inverter_string(texto)}")
